@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Default address of YOUR server folder (where index.php lives). No trailing slash.
+         You can also change it inside the app: toolbar menu > Server address.
+         Example: https://pawsmap-demo.example.com   or   https://abc-123.trycloudflare.com -->
+    <string name="server_base_url">https://YOUR-SERVER.example.com</string>
+</resources>

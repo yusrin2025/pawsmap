@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PawsMap</string>
+    <string name="app_version">Version 1.0</string>
+
+    <!-- TODO: replace with your group's GitHub repository URL (also the website URL on the About page) -->
+    <string name="app_url">https://github.com/YOUR-GITHUB/pawsmap</string>
+
+    <!-- Menu bar -->
+    <string name="nav_map">Map</string>
+    <string name="nav_report">Report</string>
+    <string name="nav_about">About</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_server">Server address</string>
+
+    <!-- Categories -->
+    <string name="cat_needs_help">Needs Help</string>
+    <string name="cat_feeding_spot">Feeding Spot</string>
+    <string name="cat_adoption">Up for Adoption</string>
+    <string name="cat_help_desc">Needs Help: an injured, sick, trapped or very young animal that needs a rescuer or vet urgently.</string>
+    <string name="cat_feed_desc">Feeding Spot: a place where a colony of strays lives and is fed regularly, so feeders can coordinate.</string>
+    <string name="cat_adopt_desc">Up for Adoption: a friendly, healthy animal looking for a home. Put a contact person in the description.</string>
+    <string name="cat_hint_default">Pick the category that fits best. Tap one to see what it means.</string>
+
+    <!-- Map -->
+    <string name="legend_title">Legend</string>
+    <string name="fab_report">Report animal</string>
+    <string name="map_status_loading">Loading reports…</string>
+    <string name="map_status_ok">%1$d reports · updated %2$s</string>
+    <string name="map_status_offline">Offline · showing last known reports</string>
+    <string name="retry">Retry</string>
+    <string name="info_reported_by">Reported by %1$s</string>
+    <string name="info_date">%1$s</string>
+
+    <!-- Report form -->
+    <string name="report_title">Report a stray animal</string>
+    <string name="report_intro">Your report appears on the shared map for rescuers, feeders and adopters. Your GPS position and device details are added automatically.</string>
+    <string name="label_name">Your name</string>
+    <string name="label_category">Category</string>
+    <string name="label_description">Description</string>
+    <string name="hint_description">Animal type, colour, condition, number of animals, contact</string>
+    <string name="label_location">Your current location</string>
+    <string name="location_finding">Finding your location…</string>
+    <string name="update_location">Update location</string>
+    <string name="submit_report">Send report</string>
+    <string name="err_name">Enter your name (2 to 30 characters)</string>
+    <string name="err_category">Please choose a category</string>
+    <string name="err_description">Description must be %1$d to %2$d characters</string>
+    <string name="err_no_gps_yet">Still waiting for your GPS location. Make sure location is on, then retry.</string>
+    <string name="report_sent_title">Report sent</string>
+    <string name="report_sent_message">Thank you for helping! Your report is now saved on the server.</string>
+    <string name="show_on_map">Show on map</string>
+    <string name="report_failed">Report not sent: %1$s</string>
+
+    <!-- Errors -->
+    <string name="perm_denied">Location permission is needed to show where you are and to send reports.</string>
+    <string name="err_no_gps">Could not get your location. Turn on GPS and try again.</string>
+    <string name="err_unreachable">Cannot reach the server. Check your internet connection and the server address.</string>
+    <string name="err_bad_response">The server did not return valid data. Check the server address (menu &gt; Server address).</string>
+    <string name="err_server_url">Enter a full address starting with http:// or https://</string>
+
+    <!-- Server address dialog -->
+    <string name="server_dialog_title">Server address</string>
+    <string name="server_dialog_hint">Server URL</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- About -->
+    <string name="about_title">About PawsMap</string>
+    <string name="about_description_title">About this app</string>
+    <string name="about_description">PawsMap lets the community put stray cats and dogs on a shared map, so rescuers, feeders and adopters can see where help is needed nearby. Built for ICT602 Mobile Technology (Group Assignment 2026).</string>
+    <string name="about_developers_title">Developers</string>
+    <!-- TODO: fill in every member's name and student number -->
+    <string name="about_developers">1. Yusrin Rafiq bin Yuslizan - 2025243804\n2. MEMBER 2 NAME - STUDENT NUMBER\n3. MEMBER 3 NAME - STUDENT NUMBER</string>
+    <string name="about_group_title">Group details</string>
+    <!-- TODO: check the programme code -->
+    <string name="about_group">Group: RCS2515B\nProgramme code: CS251\nUiTM Cawangan Perlis</string>
+    <string name="about_website_title">Website</string>
+    <string name="about_open_website">Open website</string>
+    <string name="about_copyright">© 2026 PawsMap developers (Group RCS2515B). All rights reserved.</string>
+</resources>

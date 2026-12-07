@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- main pad -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M54,56c-9,0 -17,7 -17,14.5c0,6 4.5,8.5 9,8.5c3,0 5,-1.2 8,-1.2s5,1.2 8,1.2c4.5,0 9,-2.5 9,-8.5C71,63 63,56 54,56z" />
+    <!-- toes -->
+    <path android:fillColor="#E69F00"
+        android:pathData="M33,50m-6,0a6,8 -20,1 1,12 0a6,8 -20,1 1,-12 0" />
+    <path android:fillColor="#E69F00"
+        android:pathData="M45,38m-6,0a6,8.5 0,1 1,12 0a6,8.5 0,1 1,-12 0" />
+    <path android:fillColor="#E69F00"
+        android:pathData="M63,38m-6,0a6,8.5 0,1 1,12 0a6,8.5 0,1 1,-12 0" />
+    <path android:fillColor="#E69F00"
+        android:pathData="M75,50m-6,0a6,8 20,1 1,12 0a6,8 20,1 1,-12 0" />
+</vector>

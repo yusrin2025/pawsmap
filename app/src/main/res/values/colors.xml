@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colour-blind-safe palette (Okabe-Ito): blue + amber, never red/green pairs.
+         Categories also differ by SHAPE (triangle-ish "!", bowl, heart) and always carry a text label. -->
+    <color name="primary">#005A8C</color>
+    <color name="primary_dark">#003D5E</color>
+    <color name="accent">#E69F00</color>
+    <color name="app_background">#FFF8F0</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="legend_bg">#F2FFFFFF</color>
+    <color name="text_primary">#1B1B1F</color>
+    <color name="text_secondary">#4A4F57</color>
+    <color name="divider">#D9CFC4</color>
+    <color name="notice_background">#FFF1DB</color>
+    <color name="error_text">#B34700</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Category colours -->
+    <color name="cat_help">#D55E00</color>
+    <color name="cat_feed">#0072B2</color>
+    <color name="cat_adopt">#CC79A7</color>
+    <!-- Darker variants for text on white (contrast >= 4.5:1) -->
+    <color name="cat_help_text">#B34700</color>
+    <color name="cat_feed_text">#005A8C</color>
+    <color name="cat_adopt_text">#9C4F7E</color>
+</resources>
